@@ -1,0 +1,36 @@
+# Core Web Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+python-multipart>=0.0.12
+email-validator>=2.2.0
+
+# Database & Migrations
+sqlalchemy>=2.0.35
+alembic>=1.14.0
+psycopg[binary]>=3.2.0
+
+# Vector Database & Retrieval
+qdrant-client>=1.12.0
+rank-bm25>=0.2.2
+
+# Local Embeddings & Reranking
+sentence-transformers>=3.3.0
+numpy>=1.26.0
+
+# Cloud LLM (Groq Official SDK)
+groq>=1.0.0
+
+# Document Processing
+pymupdf>=1.24.14
+python-docx>=1.1.2
+
+# Security & Auth
+python-jose[cryptography]>=3.3.0
+bcrypt>=4.2.0
+
+# Utilities & Testing
+httpx>=0.28.0
+pytest>=8.3.0
+python-dotenv>=1.0.1
